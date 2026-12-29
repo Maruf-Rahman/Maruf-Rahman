@@ -1,4 +1,4 @@
-![Maruf Rahman — Chief Information Security Officer | Red Teaming · AI Security · Cloud Security · DevSecOps](./assets/profile-banner.svg)
+![Maruf Rahman | Chief Information Security Officer | Red Teaming, AI Security, Cloud Security and DevSecOps](./assets/profile-banner.svg)
 
 <p align="center">
   <a href="https://bd.linkedin.com/in/maarufrahman"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
@@ -6,39 +6,53 @@
   <a href="https://informatix.systems/contact-us/"><strong>Professional inquiries</strong></a>
 </p>
 
-## About
+## Executive profile
 
-I am a Chief Information Security Officer at **INFORMATIX SYSTEMS**, specializing in cybersecurity strategy, authorized red teaming, cloud security, AI security and governance, and secure infrastructure engineering.
+I am a **Chief Information Security Officer (CISO) at INFORMATIX SYSTEMS** and a red teamer based in Dhaka, Bangladesh. My work spans enterprise cybersecurity, cloud and infrastructure security, AI security and governance, DevSecOps, digital forensics, and incident response.
 
-My work connects executive security leadership with practical engineering. I focus on understanding how systems fail, validating defenses through evidence, strengthening operational resilience, and translating technical risk into decisions that businesses can act on.
+I approach cybersecurity as an engineering and business discipline. My focus is on designing defensible systems, evaluating how they behave under adversarial conditions, improving operational resilience, and turning technical evidence into clear decisions for leadership.
 
-Based in Dhaka, Bangladesh, I work across enterprise technology, digital infrastructure, and security operations.
+I believe security should be built into architecture, software delivery, and everyday operations rather than treated as a final compliance exercise.
 
-## Areas of expertise
+## Professional practice
 
-| Discipline | Focus |
+| Domain | Technical and strategic focus |
 | :--- | :--- |
-| **Security leadership** | Cybersecurity strategy, risk management, governance, security architecture |
-| **Red teaming** | Authorized adversary simulation, security assessment, threat modeling, defensive validation |
-| **Digital forensics & incident response** | Evidence readiness, incident analysis, detection engineering, recovery |
-| **AI security & governance** | AI threat modeling, responsible deployment, model and agent security, AI risk management |
-| **Cloud & infrastructure security** | Identity and access, secure architecture, networks, Linux, cloud-native resilience |
-| **DevSecOps** | Secure SDLC, CI/CD security, dependency risk, infrastructure automation and hardening |
+| **Enterprise security & governance** | Security architecture, risk assessment, security strategy, control design, governance, and security program maturity |
+| **Red teaming & security assessment** | Authorized adversary simulation, threat modeling, attack-path analysis, penetration testing, defensive validation, and remediation priorities |
+| **Digital forensics & incident response** | Evidence preservation, incident reconstruction, log analysis, threat hunting, root-cause analysis, and recovery readiness |
+| **AI security & governance** | AI/LLM threat modeling, agent security, data exposure risks, secure integration, evaluation, and responsible deployment |
+| **Cloud & infrastructure engineering** | Cloud architecture, identity and access, network segmentation, Linux and Windows administration, server hardening, backup, and disaster recovery |
+| **DevSecOps & platform security** | Secure SDLC, CI/CD controls, dependency and supply-chain risk, container security, infrastructure automation, and release readiness |
+| **Security operations** | Detection engineering, monitoring, incident workflows, vulnerability management, and continuous control improvement |
 
-## Engineering focus
+## Technical ecosystem
 
-- Design secure, maintainable infrastructure with a clear threat model.
-- Build repeatable security controls into delivery workflows.
-- Use automation to improve operational visibility and reliability.
-- Practice evidence-led security assessment within explicit authorization.
-- Make security outcomes understandable to technical and executive stakeholders.
+| Layer | Technologies and practices |
+| :--- | :--- |
+| **Cloud & edge** | AWS, Microsoft Azure, Cloudflare, DNS, TLS, Zero Trust architecture |
+| **Systems & platforms** | Linux, Windows Server, Docker, Kubernetes, web and mail infrastructure |
+| **Delivery & automation** | Git, GitHub, CI/CD, scripting, infrastructure-as-code practices |
+| **Security frameworks** | NIST CSF, MITRE ATT&CK, OWASP, ISO/IEC 27001, secure SDLC |
 
-## Research & collaboration
+## How I approach enterprise engagements
 
-I am interested in practical research and collaboration on AI security, cloud security, digital forensics, defensive readiness and secure software delivery. I value responsible disclosure, reproducible findings and protecting confidential information.
+1. **Understand the environment:** map critical assets, architecture, trust boundaries, dependencies, and business priorities.
+2. **Evaluate risk:** identify realistic threats, assess control effectiveness, and establish evidence-based priorities.
+3. **Design and implement:** translate requirements into secure architecture, least-privilege access, resilient configurations, and automation.
+4. **Validate:** test within agreed scope, document the evidence, verify remediation, and assess remaining risk.
+5. **Improve continuously:** establish measurable controls, response readiness, recovery procedures, and sustainable operational practices.
 
-For professional credentials, articles and updates, visit my [LinkedIn profile](https://bd.linkedin.com/in/maarufrahman). For enterprise technology and cybersecurity services, visit [INFORMATIX SYSTEMS](https://informatix.systems/).
+Typical deliverables include architecture reviews, threat models, risk registers, technical assessment reports, remediation roadmaps, hardening baselines, and executive-level security summaries.
+
+## Research, writing & collaboration
+
+I am interested in the intersection of offensive security, digital forensics, cloud-native security, AI governance, and the engineering practices that help organizations prevent and recover from incidents.
+
+I share professional insights and research on [LinkedIn](https://bd.linkedin.com/in/maarufrahman), where my credentials and publications are also listed. Explore [INFORMATIX SYSTEMS](https://informatix.systems/) for enterprise technology and cybersecurity services.
+
+All security research and testing must respect authorization, responsible disclosure, client confidentiality, and applicable law.
 
 ---
 
-<sub>Security by design. Evidence before assumptions. Resilience through engineering.</sub>
+<p align="center"><strong>Security by design. Evidence before assumptions. Resilience through engineering.</strong></p>
