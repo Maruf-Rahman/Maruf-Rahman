@@ -16,6 +16,8 @@ I believe security should be built into architecture, software delivery, and eve
 
 ## Professional practice
 
+![Visual overview: Security leadership, red teaming, digital forensics, AI security, cloud and infrastructure security, and DevSecOps](./assets/enterprise-expertise.svg)
+
 | Domain | Technical and strategic focus |
 | :--- | :--- |
 | **Enterprise security & governance** | Security architecture, risk assessment, security strategy, control design, governance, and security program maturity |
@@ -28,12 +30,7 @@ I believe security should be built into architecture, software delivery, and eve
 
 ## Technical ecosystem
 
-| Layer | Technologies and practices |
-| :--- | :--- |
-| **Cloud & edge** | AWS, Microsoft Azure, Cloudflare, DNS, TLS, Zero Trust architecture |
-| **Systems & platforms** | Linux, Windows Server, Docker, Kubernetes, web and mail infrastructure |
-| **Delivery & automation** | Git, GitHub, CI/CD, scripting, infrastructure-as-code practices |
-| **Security frameworks** | NIST CSF, MITRE ATT&CK, OWASP, ISO/IEC 27001, secure SDLC |
+![Technical ecosystem: AWS, Azure, Cloudflare; Linux, Windows Server, Docker, Kubernetes; Git, GitHub, CI/CD and infrastructure as code; NIST, MITRE ATT&CK, OWASP and ISO 27001](./assets/technical-ecosystem.svg)
 
 ## How I approach enterprise engagements
 
@@ -48,6 +45,11 @@ Typical deliverables include architecture reviews, threat models, risk registers
 ## Research, writing & collaboration
 
 I am interested in the intersection of offensive security, digital forensics, cloud-native security, AI governance, and the engineering practices that help organizations prevent and recover from incidents.
+
+### Selected public perspectives
+
+- [Red team resilience and the value of defensive validation](https://www.linkedin.com/feed/update/urn:li:share:7543353294396739584/)
+- [Digital forensics: preserving evidence before incident response](https://www.linkedin.com/feed/update/urn:li:share:7543527642969456640/)
 
 I share professional insights and research on [LinkedIn](https://bd.linkedin.com/in/maarufrahman), where my credentials and publications are also listed. Explore [INFORMATIX SYSTEMS](https://informatix.systems/) for enterprise technology and cybersecurity services.
 
