@@ -16,7 +16,7 @@ Security belongs in architecture, software delivery, and everyday operations, no
 
 ## Open-source engineering portfolio
 
-![Release evidence: 10 public releases, 70 local tests passed, 10 of 10 GitHub CI workflows successful on December 29, 2026](./assets/portfolio-evidence.svg)
+![Release evidence: 11 public releases, 79 local tests passed, 11 of 11 GitHub CI workflows successful on December 29, 2026](./assets/portfolio-evidence.svg)
 
 I maintain a collection of independently runnable security tools and engineering reference implementations. Each initial release includes documented usage, synthetic examples, versioned source code, tests, security guidance and CI. The goal is practical, reproducible work rather than decorative activity metrics.
 
@@ -39,6 +39,7 @@ I maintain a collection of independently runnable security tools and engineering
 | **[Zero Trust Blueprint](https://github.com/Maruf-Rahman/zero-trust-blueprint)** | Reference architecture and declarative access policy validation | [v0.1.0](https://github.com/Maruf-Rahman/zero-trust-blueprint/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/zero-trust-blueprint/actions/runs/52473752942) |
 | **[Incident Response Playbooks](https://github.com/Maruf-Rahman/incident-response-playbooks)** | Practical defensive playbooks and executable case checklists | [v0.1.0](https://github.com/Maruf-Rahman/incident-response-playbooks/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/incident-response-playbooks/actions/runs/52473753227) |
 | **[AI Governance Framework](https://github.com/Maruf-Rahman/ai-governance-framework)** | Risk ownership, governance and release-readiness validation | [v0.1.0](https://github.com/Maruf-Rahman/ai-governance-framework/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/ai-governance-framework/actions/runs/52474167017) |
+| **[Security Engineering Handbook](https://github.com/Maruf-Rahman/security-engineering-handbook)** | Security engineering, threat-model, ADR and code-review artifact validation | [v0.1.0](https://github.com/Maruf-Rahman/security-engineering-handbook/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/security-engineering-handbook/actions/runs/52483491044) |
 
 The release and CI links above provide publicly verifiable evidence. These are scoped **v0.1.0 reference implementations**, not claims of production readiness, certification, or comprehensive security assurance. All testing is limited to authorized systems or synthetic data.
 
