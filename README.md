@@ -12,7 +12,35 @@ I am a **Chief Information Security Officer (CISO) at INFORMATIX SYSTEMS** and a
 
 I approach cybersecurity as an engineering and business discipline. My focus is on designing defensible systems, evaluating how they behave under adversarial conditions, improving operational resilience, and turning technical evidence into clear decisions for leadership.
 
-I believe security should be built into architecture, software delivery, and everyday operations rather than treated as a final compliance exercise.
+Security belongs in architecture, software delivery, and everyday operations, not just in a final compliance exercise.
+
+## Open-source engineering portfolio
+
+![Release evidence: 10 public releases, 70 local tests passed, 10 of 10 GitHub CI workflows successful on December 29, 2026](./assets/portfolio-evidence.svg)
+
+I maintain a collection of independently runnable security tools and engineering reference implementations. Each initial release includes documented usage, synthetic examples, versioned source code, tests, security guidance and CI. The goal is practical, reproducible work rather than decorative activity metrics.
+
+### Security tooling & platform engineering
+
+| Project | Professional use case | Verified release |
+| :--- | :--- | :--- |
+| **[ServerGuard](https://github.com/Maruf-Rahman/serverguard)** | Read-only Linux configuration audits and evidence-based reports | [v0.1.0](https://github.com/Maruf-Rahman/serverguard/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/serverguard/actions/runs/52473374153) |
+| **[WebHealth](https://github.com/Maruf-Rahman/webhealth)** | DNS, TLS, HTTP and email authentication diagnostics | [v0.1.0](https://github.com/Maruf-Rahman/webhealth/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/webhealth/actions/runs/52473517589) |
+| **[ForensicKit](https://github.com/Maruf-Rahman/forensickit)** | SHA-256 evidence manifests and forensic timeline normalization | [v0.1.0](https://github.com/Maruf-Rahman/forensickit/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/forensickit/actions/runs/52473518290) |
+| **[CloudGuard](https://github.com/Maruf-Rahman/cloudguard)** | Offline assessment of AWS, Azure and Cloudflare configuration exports | [v0.1.0](https://github.com/Maruf-Rahman/cloudguard/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/cloudguard/actions/runs/52473517881) |
+| **[SecurePipeline](https://github.com/Maruf-Rahman/securepipeline)** | Deterministic security gates and secure CI/CD reference workflows | [v0.1.0](https://github.com/Maruf-Rahman/securepipeline/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/securepipeline/actions/runs/52473518010) |
+| **[AI Security Lab](https://github.com/Maruf-Rahman/ai-security-lab)** | Synthetic agent authorization and safe-disclosure evaluation | [v0.1.0](https://github.com/Maruf-Rahman/ai-security-lab/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/ai-security-lab/actions/runs/52473750569) |
+
+### Architecture, incident response & governance
+
+| Project | Professional use case | Verified release |
+| :--- | :--- | :--- |
+| **[Enterprise Architecture Lab](https://github.com/Maruf-Rahman/enterprise-architecture-lab)** | Architecture review, trust boundaries and recovery estimation | [v0.1.0](https://github.com/Maruf-Rahman/enterprise-architecture-lab/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/enterprise-architecture-lab/actions/runs/52473751844) |
+| **[Zero Trust Blueprint](https://github.com/Maruf-Rahman/zero-trust-blueprint)** | Reference architecture and declarative access policy validation | [v0.1.0](https://github.com/Maruf-Rahman/zero-trust-blueprint/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/zero-trust-blueprint/actions/runs/52473752942) |
+| **[Incident Response Playbooks](https://github.com/Maruf-Rahman/incident-response-playbooks)** | Practical defensive playbooks and executable case checklists | [v0.1.0](https://github.com/Maruf-Rahman/incident-response-playbooks/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/incident-response-playbooks/actions/runs/52473753227) |
+| **[AI Governance Framework](https://github.com/Maruf-Rahman/ai-governance-framework)** | Risk ownership, governance and release-readiness validation | [v0.1.0](https://github.com/Maruf-Rahman/ai-governance-framework/releases/tag/v0.1.0) · [CI](https://github.com/Maruf-Rahman/ai-governance-framework/actions/runs/52474167017) |
+
+The release and CI links above provide publicly verifiable evidence. These are scoped **v0.1.0 reference implementations**, not claims of production readiness, certification, or comprehensive security assurance. All testing is limited to authorized systems or synthetic data.
 
 ## Professional practice
 
